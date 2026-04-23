@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel tours</title>
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- travel css -->
+    <link rel="stylesheet" href="cssFolder/index.css">
+    <!-- bootstrap icon css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- about css -->
+    <link rel="stylesheet" href="cssFolder/about.css">
+    <!-- tours css -->
+     <link rel="stylesheet" href="cssFolder/tours.css">
+      <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+</head>
+<body>
+
+<div id="header1">
+    <!-- ========================== navbar ====================== -->
+    <div class="container-fluid navContainer" style="background-color: #10b981;">
+        <div class="container">
+
+
+        <!-- Navbar Start -->
+        <nav class="navbar navbar-expand-lg navbar-dark px-3 py-3">
+            <div class="container-fluid">
+
+                <a class="navbar-brand fw-bold" href="index.html">MyTravel</a>
+
+                <div class="d-none d-lg-flex mx-auto">
+                    <ul class="navbar-nav align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="destination.html">Destinations</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+                                Explore
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="tours.html">Tour Details</a></li>
+                                <li><a class="dropdown-item" href="booking.html">Booking</a></li>
+                                <li><a class="dropdown-item" href="terms-condition.html">Terms & Conditions</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="contactus.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <button class="navbar-toggler d-lg-none border-0 shadow-none ms-auto" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-end text-bg-dark d-lg-none" id="mobileMenu">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title">MyTravel Menu</h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link text-white" href="about.html">About Us</a></li>
+                            <li class="nav-item"><a class="nav-link text-white" href="destination.html">Destinations</a></li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+                                    Explore
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="tours.html">Tour Details</a></li>
+                                    <li><a class="dropdown-item" href="booking.html">Booking</a></li>
+                                    <li><a class="dropdown-item" href="terms-condition.html">Terms & Conditions</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item mb-2">
+                                <a class="nav-link text-white" href="contactus.html">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+        <!-- Navbar End -->
+
+    </div>
+    </div>
+<div class="container-fluid aboutText">
+    <div class="container">
+       <div class="row">
+        <div class="col-12 text-center">
+            <h4>Tours</h4>
+            <p>Esse dolorum voluptatum ullam est sint nemo et est ipsa porro placeat quibusdam quia assumenda numquam molestias.</p>
+        </div>
+       </div>
+    </div>
+</div>
+</div>
+
+<!-- ======================= Curated Experience ========================== -->
+<div class="container-fluid curated-experience">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-12 col-lg-6">
+                <h5 class="text-uppercase fs-6" style="color: #10b981;">Curated Experiences</h5>
+                <h1 class="fw-bold">Explore Handpicked <br> Destinations Worldwide</h1>
+                <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac <br> turpis egestas. Browse our collection and start planning your next escape.</p>
+            </div>
+            <div class="col-lg-2"></div>
+            <div class="col-12 col-lg-4">
+                <div class="destinationicon">
+                    <div class="compass"><i class="bi bi-compass fs-5" style="color: #10b981;"></i></div><input type="text" placeholder="Search Destination....."><div class="arrow"><i class="bi bi-arrow-right-circle fs-5 text-white"></i></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ======================= Browsed by theme ========================== -->
+<div class="container-fluid browsedbytheme">
+  <div class="container">
+    <div class="row">
+        <h4 class="fw-bold" style="color: #10b981;">Browse by Theme</h4>
+    </div>
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-5.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">Peak Expeditions</h6>
+            <p>21 trips</p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-6.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">Mountain Adventures</h6>
+            <p>18 trips</p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-7.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">Desert Safari</h6>
+            <p>12 trips</p>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-8.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">Island Getaway</h6>
+            <p>25 trips</p>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-9.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">City Explorer</h6>
+            <p>30 trips</p>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide">
+          <div class="image">
+            <img src="https://builder.bootstrapmade.com/static/img/travel/misc-10.webp" alt="">
+          </div>
+          <div class="content">
+            <h6 class="fs-5">Jungle Trek</h6>
+            <p>15 trips</p>
+          </div>
+        </div>
+
+      </div>
+
+      
+      <!-- <div class="swiper-pagination"></div> -->
+
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED TOURS -->
+
+<div class="container-fluid py-3" id="featuredtours">
+    <div class="container">
+
+        <!-- Heading -->
+        <div class="row">
+            <div class="col-12 text-center text">
+                <h4>
+                    <span><hr></span> Featured Tours <span><hr></span>
+                </h4>
+                <p>Explore handpicked travel experiences designed for adventure, relaxation, and unforgettable memories.</p>
+            </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="row mt-3 g-4">
+
+            <!-- Card 1 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-12.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">TOP RATED</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$3,490</h5>
+                                <h6>Alpine Summit Adventure</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 7 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> Switzerland</button>
+                                </div>
+                                <p>Explore breathtaking alpine landscapes, snow-covered peaks, and scenic trails with guided trekking.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-2.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">POPULAR</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$2,250</h5>
+                                <h6>Maldives Luxury Escape</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 5 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> Maldives</button>
+                                </div>
+                                <p>Relax in overwater villas, enjoy turquoise lagoons, and indulge in a luxury island experience.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-5.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">BEST SELLER</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$1,950</h5>
+                                <h6>Arabian Desert Safari</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 4 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> Dubai</button>
+                                </div>
+                                <p>Experience dune bashing, camel rides, and magical desert nights under a sky full of stars.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-8.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">NEW</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$2,890</h5>
+                                <h6>European Heritage Tour</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 8 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> France</button>
+                                </div>
+                                <p>Discover iconic cities, historic landmarks, and world-famous cuisine across Europe.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-9.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">TRENDING</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$2,450</h5>
+                                <h6>Mountain Lake Escape</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 6 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> Canada</button>
+                                </div>
+                                <p>Unwind by peaceful lakes surrounded by majestic mountains and fresh natural air.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-12 col-lg-6">
+                <div class="tourscard">
+                    <div class="row g-0">
+                        <div class="col-5">
+                            <div class="image">
+                                <img src="https://builder.bootstrapmade.com/static/img/travel/tour-11.webp" class="img-fluid">
+                                <div class="toprated">
+                                    <a href="#">HOT DEAL</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-7">
+                            <div class="content">
+                                <h5>$1,750</h5>
+                                <h6>Historic Italy Discovery</h6>
+                                <div class="daysPlace">
+                                    <button><i class="bi bi-compass"></i> 5 Days</button>
+                                    <button><i class="bi bi-pin-map"></i> Italy</button>
+                                </div>
+                                <p>Walk through ancient streets, explore iconic monuments, and experience rich culture.</p>
+                                <hr>
+                                <a href="#">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- ========================== Footer =========================== -->
+<footer id="footer">
+    <div class="container">
+        <div class="row">
+
+            <!-- About -->
+            <div class="col-12 col-md-6 col-lg-3 footer-box">
+                <h3>MyTravel</h3>
+                <p>Explore breathtaking destinations, unique cultures, and unforgettable experiences with us.</p>
+            </div>
+
+            <!-- Links -->
+            <div class="col-12 col-md-6 col-lg-3 footer-box">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Tours</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Support -->
+            <div class="col-12 col-md-6 col-lg-3 footer-box">
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <!-- Social -->
+            <div class="col-12 col-md-6 col-lg-3 footer-box">
+                <h5>Follow Us</h5>
+                <div class="social-icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p>© 2026 MyTravel. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+   var swiper = new Swiper(".mySwiper", {
+  slidesPerView: 1,
+  spaceBetween: 20,
+  loop: true,
+
+  // ✅ Keep pagination
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+
+
+  autoplay: {
+    delay: 2000,
+    disableOnInteraction: true,
+    pauseOnMouseEnter: true 
+  },
+
+  breakpoints: {
+    576: {
+      slidesPerView: 1
+    },
+    768: {
+      slidesPerView: 3
+    },
+    992: {
+      slidesPerView: 4
+    }
+  }
+});
+</script>
+</body>
+</html>

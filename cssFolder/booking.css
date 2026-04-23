@@ -1,0 +1,97 @@
+#booking {
+  background: #f8fafc;
+}
+
+/* Image Overlay */
+.booking-img {
+  position: relative;
+}
+
+.booking-img img {
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Overlay Text */
+.overlay-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: #fff;
+}
+
+.overlay-text h4 {
+  font-weight: bold;
+}
+
+.overlay-text p {
+  font-size: 14px;
+}
+
+/* Dark Gradient Overlay */
+.booking-img::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* Form Styling */
+.card {
+  background: #fff;
+}
+
+/* Input focus */
+.form-control:focus,
+.form-select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 0.2rem rgba(79,70,229,0.2);
+}
+
+/* Button */
+.btn-primary {
+  background: #4f46e5;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #3730a3;
+}
+/* ===================== Why Choose Us ===================== */
+#whyChoose {
+  background: #f9fbfd;
+}
+
+/* Card */
+.feature-card {
+  background: #fff;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Hover */
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Icon */
+.feature-card .icon {
+  font-size: 40px;
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.feature-card h5 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #666;
+}

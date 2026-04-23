@@ -1,0 +1,867 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#header{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('https://content.pexels.com/images/canva/ai-generated-ad/off-theme/golden_hour_mountain_ridge-full.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* ✅ THIS FIXES IMAGE */
+}
+.navContainer{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    color: #ffffff;
+    font-weight: bold;
+}
+#JourneyContainer{
+     position: fixed;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 50px);
+    overflow-y: auto;
+    background-color: rgba(0, 0,0, 0.3);
+
+    z-index: 1;
+}
+#journey{
+     margin-top: 10%;
+    z-index: 2;
+}
+.adventureawaits{
+   width: 250px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 10px;
+   gap: 10px;
+    background-color:  rgba(16, 185, 129, 0.4);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #10b981;
+}
+.adventureawaits .text p{
+    margin-bottom: 0px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.adventureawaits .icon i{
+    color: #ffffff;
+}
+#journey h1{
+    color: #ffffff;
+    margin: 10px 0px;
+    font-size: 55px;
+}
+#journey .des{
+    color: #ffffffdf;
+}
+.beginbutton{
+    display: flex;
+    
+    justify-content: center;
+    gap: 7px;
+}
+.beginbutton button{
+    padding: 15px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+}
+.beginbutton button h6{
+    margin-bottom: 0px;
+    color: #ffffff;
+    font-weight: bold;
+}
+.beginbutton button:first-child{
+    background-color: #10b981;
+}
+.beginbutton button:last-child{
+    background-color: transparent;
+    border: 2px solid #ffffff;
+}
+
+
+/* destination Arrival Date Departure Date Adults Children */
+.dataContainer {
+    background-color: #000;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+/* Label */
+.contentBox p {
+    color: #fff;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Common Input Box */
+.iconInput,
+.dateiconInput {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 6px;
+}
+
+/* Icons */
+.iconInput i,
+.dateiconInput i {
+    color: #10b981;
+}
+
+/* Input */
+.iconInput input,
+.dateiconInput input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+}
+
+/* Placeholder */
+.iconInput input::placeholder {
+    color: #ccc;
+}
+
+/* Fix datetime icon color */
+
+/* Search Button */
+.searchBtn {
+    background: #10b981;
+    color: #fff;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    height: 50px;
+}
+
+.searchBtn:hover {
+    background: #059669;
+}
+.statsContainer {
+    margin-top: 20px;
+   
+}
+
+/* Box */
+.statBox {
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+     
+}
+
+/* Icon */
+.statBox i {
+    font-size: 28px;
+    color: #10b981;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Text */
+.statBox h6 {
+    color: #ffffff;
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Sub text */
+.statBox h6 span {
+    display: block;
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* Hover effect */
+.statBox:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+/* ================= ABOUT SECTION ================= */
+#about {
+    background: #f9fbfd;
+    padding: 80px 0;
+    position: relative;          /* 🔥 added */
+    z-index: 5;  
+  
+}
+
+/* Image styling */
+#about .image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+#about .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    transition: transform 0.5s ease;
+}
+
+/* Image hover effect */
+#about .image:hover img {
+    transform: scale(1.08);
+}
+
+/* Right content section */
+#about .secondSection {
+    padding-left: 40px;
+}
+
+/* Small heading (About Us) */
+#about h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #10b981;
+    margin-bottom: 10px;
+}
+
+#about h4 span {
+    width: 40px;
+}
+
+#about h4 span hr {
+    border: none;
+    height: 2px;
+    background-color: #10b981;
+    margin: 0;
+}
+
+/* Main heading */
+#about h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+/* Paragraph */
+#about p {
+    font-size: 16px;
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* List styling */
+#about ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+#about ul li {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Icon styling */
+#about ul li i {
+    color: #10b981;
+    font-size: 18px;
+}
+
+/* Hover effect on list */
+#about ul li:hover {
+    transform: translateX(5px);
+    transition: 0.3s;
+    color: #111827;
+}
+
+/* ============================ Why Choose Us ====================== */
+
+/* Section Styling */
+#chooseus {
+    background-color: #f9fbfd;
+    position: relative;
+    z-index: 5;
+    border-top: 3px solid #10b981;
+    padding: 80px 0;
+}
+
+/* Heading Styling */
+#chooseus h4 {
+    color: #10b981;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+#chooseus h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#chooseus p {
+    color: #6c757d;
+    font-size: 15px;
+}
+
+/* Box Styling */
+.chooseusBox {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    transition: 0.3s ease;
+    height: 100%;
+    border-left: 5px solid #10b981;
+}
+
+/* Hover Effect */
+.chooseusBox:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Icon Styling */
+.chooseusBox .icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 26px;
+    transition: 0.3s ease;
+}
+
+/* Icon Hover */
+.chooseusBox:hover .icon {
+    background: #10b981;
+    color: #fff;
+}
+
+/* Text Styling */
+.chooseusBox .text h5 {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.chooseusBox .text p {
+    font-size: 14px;
+    color: #6c757d;
+    margin: 0;
+}
+
+
+/* ======================== Featured Destination ======================= */
+
+#featuredDestination{
+    position: relative;
+    z-index: 5;
+    background-color: #f9fbfd;
+    border-top: 3px solid #10b981;
+}
+
+#featuredDestination .text{
+    text-align: center;
+}
+
+#featuredDestination .text h4{
+   display: flex;
+   gap: 10px;
+   color: #10b981;
+   width: 550px;
+   margin: auto;
+   justify-content: center;
+}
+
+#featuredDestination .text h4 span{
+    width: 60px;
+}
+
+.picturebox {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    height: 300px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.picturebox .image{
+    overflow: hidden;
+    height: 100%;   /* 🔥 very important */
+    
+}
+
+.picturebox .image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* fills box */
+    object-position: center;  /* 🔥 keeps image centered */
+    display: block;
+}
+
+.features{
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 10px;
+    margin-right: 10px;
+    
+}
+
+.features .featuresbtn{
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    padding: 5px;
+}
+
+.features .featuresbtn a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#trending{
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 1px solid #fff;
+}
+
+#scenic{
+    background-color: #059669;
+}
+
+
+.overlay{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.4);
+
+    transform: translateY(100%);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0;   /* 🔥 added */
+}
+
+.overlay .iconbox{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+
+.overlay .iconbox h6,
+.overlay .iconbox h4{
+    color: #fff;
+    font-weight: bold;
+}
+
+.overlay .iconbox p{
+    color: #ffffffe2;
+    margin-bottom: 0;
+}
+
+.overlay .iconbox a{
+    color: #10b981;
+    font-weight: bold;
+}
+
+/* ✅ Hover effect */
+.picturebox:hover .overlay{
+    transform: translateY(0);
+    opacity: 1;
+}
+
+/* ============================ Featured Tours ======================== */
+#featuredtours{
+     position: relative;
+    z-index: 5;
+    background-color: #f9fbfd;
+    border-top: 3px solid #10b981;
+}
+#featuredtours .text{
+    text-align: center;
+}
+
+#featuredtours .text h4{
+   display: flex;
+   gap: 10px;
+   color: #10b981;
+   width: 550px;
+   margin: auto;
+   justify-content: center;
+}
+
+#featuredtours .text h4 span{
+    width: 60px;
+}
+/* Card Container */
+.row.mt-3 > .col-lg-6 {
+    margin-bottom: 20px;
+}
+
+/* Main Card */
+.tourscard .row {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    padding: 0 !important;
+}
+
+/* Hover Effect */
+.tourscard .row:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Image Section */
+.image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px 0 0 16px;
+    width: 100%;
+    height: 100%;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Image Zoom on Hover */
+.row.mt-3 .row:hover .image img {
+    transform: scale(1.1);
+}
+
+/* Top Rated Badge */
+.toprated {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.toprated a {
+    background: #10b981;
+    color: #fff;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Content Section */
+.content {
+    padding: 15px;
+}
+
+/* Price */
+.content h5 {
+    color: #10b981;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Title */
+.content h6 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Days & Location Buttons */
+.daysPlace {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.daysPlace button {
+    border: none;
+    background: #f1f5f9;
+    padding: 5px 10px;
+    border-radius: 20px;
+    cursor: default;
+}
+
+.daysPlace h6 {
+    margin: 0;
+    font-size: 13px;
+    color: #555;
+}
+
+/* Paragraph */
+.content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Divider */
+.content hr {
+    margin: 10px 0;
+}
+
+/* View Details Button */
+.content a {
+    text-decoration: none;
+    color: #10b981;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+.content a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #10b981;
+    left: 0;
+    bottom: -2px;
+    transition: 0.3s;
+}
+
+.content a:hover::after {
+    width: 100%;
+}
+
+/* ==========================  Embark on a journey =========================== */
+ #embark{
+    position: relative;
+    z-index: 5;
+    background-color: #f9fafb;
+    border-top: 3px solid #10b981;
+}
+#embark .embark-btn{
+    padding:10px 5px;
+    border-radius: 10px;
+    background-color: #e2f4ee;
+    width: 200px;
+    text-align: center;
+}
+#embark .embark-btn h6{
+    margin-bottom: 0px;
+    color: #10b981;
+    font-weight: bold;
+}
+#embark h1{
+    font-weight: bold;
+    color: #000;
+    margin: 20px 0px;
+} 
+
+.discover-build{
+    display: flex;
+    gap: 10px;
+}
+
+.discover-build .discover{
+    background-color: #10b981;
+    color:#fff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px;
+}
+.discover-build .discover a{
+    color: #fff;
+}
+.discover-build .build{
+    background-color: transparent;
+    font-weight: bold;
+    border: 1px solid #10b981;
+    text-decoration: none;
+    padding: 10px;}
+.discover-build .build a{
+color: #10b981;
+}
+.discover-build a{
+    text-decoration: none;
+} 
+#embark .image{
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ========================== Footer =========================== */
+#footer {
+    background: #0f172a;
+    color: #cbd5e1;
+    padding: 60px 0 20px;
+    position: relative;
+    z-index: 5;
+}
+
+/* Footer boxes */
+.footer-box {
+    margin-bottom: 30px;
+}
+
+/* Headings */
+#footer h3 {
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+#footer h5 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+/* Paragraph */
+#footer p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Links */
+#footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+#footer ul li {
+    margin-bottom: 10px;
+}
+
+#footer ul li a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+#footer ul li a:hover {
+    color: #38bdf8;
+    padding-left: 5px;
+}
+
+/* Social icons */
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 18px;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+/* Bottom line */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #1e293b;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+
+/* Responsive Spacing */
+@media (max-width: 768px) {
+    .chooseusBox {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .overlay .iconbox{
+     margin-top: 150px;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+    #about .secondSection {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+
+    #about h2 {
+        font-size: 28px;
+    }
+}
+
+/* mobile responsive */
+
+@media screen and (max-width: 570px) {
+    .beginbutton{
+        flex-direction: column;
+    }
+    #about {
+        padding: 50px 10px;
+    }
+
+    #about h2 {
+        font-size: 24px;
+    }
+
+    #about p {
+        font-size: 14px;
+    }
+    #featuredDestination .text h4{
+        width: 0;
+    }
+    #featuredtours .text h4{
+        width: 0;
+    }
+    .overlay .iconbox{
+     margin-top: 50px;
+    }
+    .tourscard .row{
+        flex-direction: column;
+    }
+    .tourscard .row .col-5{
+        width: 100%;
+    }
+    .tourscard .row .col-7{
+        width: 100%;
+    }
+    .image {
+    border-radius: 16px;
+}
+.discover-build{
+    flex-direction: column;
+    text-align: center;
+}
+
+}

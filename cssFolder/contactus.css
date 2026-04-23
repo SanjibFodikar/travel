@@ -1,0 +1,47 @@
+/* ===================== Contact Section ===================== */
+#contact {
+  background: #f9fbfd;
+}
+
+/* Info box */
+.info-box {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  background-color: aqua;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.info-box i {
+  font-size: 22px;
+  color: #4f46e5;
+}
+
+.info-box h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.info-box p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Form */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Button */
+.contact-form .btn-primary {
+  background: #4f46e5;
+  border: none;
+}
+
+.contact-form .btn-primary:hover {
+  background: #3730a3;
+}
